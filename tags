@@ -1,0 +1,506 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_OUTPUT_EXCMD	mixed	/number, pattern, mixed, or combineV2/
+!_TAG_OUTPUT_FILESEP	slash	/slash or backslash/
+!_TAG_OUTPUT_MODE	u-ctags	/u-ctags or e-ctags/
+!_TAG_PATTERN_LENGTH_LIMIT	96	/0 for no limit/
+!_TAG_PROC_CWD	/home/puneet/scratch/flexograph-eval/systems/in-mem/gapbs/	//
+!_TAG_PROGRAM_AUTHOR	Universal Ctags Team	//
+!_TAG_PROGRAM_NAME	Universal Ctags	/Derived from Exuberant Ctags/
+!_TAG_PROGRAM_URL	https://ctags.io/	/official site/
+!_TAG_PROGRAM_VERSION	5.9.0	//
+$(GRAPH_DIR)/kron.sg	benchmark/bench.mk	/^$(GRAPH_DIR)\/kron.sg: converter$/;"	t
+$(GRAPH_DIR)/kron.wsg	benchmark/bench.mk	/^$(GRAPH_DIR)\/kron.wsg: converter$/;"	t
+$(GRAPH_DIR)/kronU.sg	benchmark/bench.mk	/^$(GRAPH_DIR)\/kronU.sg: $(GRAPH_DIR)\/kron.sg converter$/;"	t
+$(GRAPH_DIR)/road.sg	benchmark/bench.mk	/^$(GRAPH_DIR)\/road.sg: $(RAW_GRAPH_DIR)\/USA-road-d.USA.gr converter$/;"	t
+$(GRAPH_DIR)/road.wsg	benchmark/bench.mk	/^$(GRAPH_DIR)\/road.wsg: $(RAW_GRAPH_DIR)\/USA-road-d.USA.gr converter$/;"	t
+$(GRAPH_DIR)/roadU.sg	benchmark/bench.mk	/^$(GRAPH_DIR)\/roadU.sg: $(RAW_GRAPH_DIR)\/USA-road-d.USA.gr converter$/;"	t
+$(GRAPH_DIR)/twitter.sg	benchmark/bench.mk	/^$(GRAPH_DIR)\/twitter.sg: $(RAW_GRAPH_DIR)\/twitter.el converter$/;"	t
+$(GRAPH_DIR)/twitter.wsg	benchmark/bench.mk	/^$(GRAPH_DIR)\/twitter.wsg: $(RAW_GRAPH_DIR)\/twitter.el converter$/;"	t
+$(GRAPH_DIR)/twitterU.sg	benchmark/bench.mk	/^$(GRAPH_DIR)\/twitterU.sg: $(RAW_GRAPH_DIR)\/twitter.el converter$/;"	t
+$(GRAPH_DIR)/urand.sg	benchmark/bench.mk	/^$(GRAPH_DIR)\/urand.sg: converter$/;"	t
+$(GRAPH_DIR)/urand.wsg	benchmark/bench.mk	/^$(GRAPH_DIR)\/urand.wsg: converter$/;"	t
+$(GRAPH_DIR)/urandU.sg	benchmark/bench.mk	/^$(GRAPH_DIR)\/urandU.sg: $(GRAPH_DIR)\/urand.sg converter$/;"	t
+$(GRAPH_DIR)/web.sg	benchmark/bench.mk	/^$(GRAPH_DIR)\/web.sg: $(RAW_GRAPH_DIR)\/sk-2005\/sk-2005.mtx converter$/;"	t
+$(GRAPH_DIR)/web.wsg	benchmark/bench.mk	/^$(GRAPH_DIR)\/web.wsg: $(RAW_GRAPH_DIR)\/sk-2005\/sk-2005.mtx converter$/;"	t
+$(GRAPH_DIR)/webU.sg	benchmark/bench.mk	/^$(GRAPH_DIR)\/webU.sg: $(RAW_GRAPH_DIR)\/sk-2005\/sk-2005.mtx converter$/;"	t
+$(OUTPUT_DIR)	benchmark/bench.mk	/^$(OUTPUT_DIR):$/;"	t
+$(OUTPUT_DIR)/bc-%.out	benchmark/bench.mk	/^$(OUTPUT_DIR)\/bc-%.out: $(GRAPH_DIR)\/%.sg bc$/;"	t
+$(OUTPUT_DIR)/bfs-%.out	benchmark/bench.mk	/^$(OUTPUT_DIR)\/bfs-%.out : $(GRAPH_DIR)\/%.sg bfs$/;"	t
+$(OUTPUT_DIR)/cc-%.out	benchmark/bench.mk	/^$(OUTPUT_DIR)\/cc-%.out: $(GRAPH_DIR)\/%.sg cc$/;"	t
+$(OUTPUT_DIR)/pr-%.out	benchmark/bench.mk	/^$(OUTPUT_DIR)\/pr-%.out: $(GRAPH_DIR)\/%.sg pr$/;"	t
+$(OUTPUT_DIR)/sssp-kron.out	benchmark/bench.mk	/^$(OUTPUT_DIR)\/sssp-kron.out: $(GRAPH_DIR)\/kron.wsg sssp$/;"	t
+$(OUTPUT_DIR)/sssp-road.out	benchmark/bench.mk	/^$(OUTPUT_DIR)\/sssp-road.out: $(GRAPH_DIR)\/road.wsg sssp$/;"	t
+$(OUTPUT_DIR)/sssp-twitter.out	benchmark/bench.mk	/^$(OUTPUT_DIR)\/sssp-twitter.out: $(GRAPH_DIR)\/twitter.wsg sssp$/;"	t
+$(OUTPUT_DIR)/sssp-urand.out	benchmark/bench.mk	/^$(OUTPUT_DIR)\/sssp-urand.out: $(GRAPH_DIR)\/urand.wsg sssp$/;"	t
+$(OUTPUT_DIR)/sssp-web.out	benchmark/bench.mk	/^$(OUTPUT_DIR)\/sssp-web.out: $(GRAPH_DIR)\/web.wsg sssp$/;"	t
+$(OUTPUT_DIR)/tc-%.out	benchmark/bench.mk	/^$(OUTPUT_DIR)\/tc-%.out: $(GRAPH_DIR)\/%U.sg tc$/;"	t
+$(RAW_GRAPH_DIR)	benchmark/bench.mk	/^$(RAW_GRAPH_DIR):$/;"	t
+$(RAW_GRAPH_DIR)/USA-road-d.USA.gr	benchmark/bench.mk	/^$(RAW_GRAPH_DIR)\/USA-road-d.USA.gr: $(RAW_GRAPH_DIR)\/USA-road-d.USA.gr.gz$/;"	t
+$(RAW_GRAPH_DIR)/USA-road-d.USA.gr.gz	benchmark/bench.mk	/^$(RAW_GRAPH_DIR)\/USA-road-d.USA.gr.gz:$/;"	t
+$(RAW_GRAPH_DIR)/sk-2005.tar.gz	benchmark/bench.mk	/^$(RAW_GRAPH_DIR)\/sk-2005.tar.gz:$/;"	t
+$(RAW_GRAPH_DIR)/sk-2005/sk-2005.mtx	benchmark/bench.mk	/^$(RAW_GRAPH_DIR)\/sk-2005\/sk-2005.mtx: $(RAW_GRAPH_DIR)\/sk-2005.tar.gz$/;"	t
+$(RAW_GRAPH_DIR)/twitter.el	benchmark/bench.mk	/^$(RAW_GRAPH_DIR)\/twitter.el: $(RAW_GRAPH_DIR)\/twitter_rv.net$/;"	t
+$(RAW_GRAPH_DIR)/twitter_rv.net	benchmark/bench.mk	/^$(RAW_GRAPH_DIR)\/twitter_rv.net: $(RAW_GRAPH_DIR)\/twitter_rv.net.00.gz $(RAW_GRAPH_DIR)\/twitt/;"	t
+$(RAW_GRAPH_DIR)/twitter_rv.net.%.gz	benchmark/bench.mk	/^$(RAW_GRAPH_DIR)\/twitter_rv.net.%.gz:$/;"	t
+%	Makefile	/^% : src\/%.cc src\/*.h$/;"	t
+ALL_GRAPHS	benchmark/bench.mk	/^ALL_GRAPHS =\\$/;"	m
+ALL_GRAPHS_WITH_PATHS	benchmark/bench.mk	/^ALL_GRAPHS_WITH_PATHS = $(addprefix $(GRAPH_DIR)\/, $(ALL_GRAPHS))$/;"	m
+AddHelpLine	src/command_line.h	/^  void AddHelpLine(char opt, std::string opt_arg, std::string text,$/;"	f	class:CLBase	typeref:typename:void
+Afforest	src/cc.cc	/^pvector<NodeID> Afforest(const Graph &g, bool logging_enabled = false,$/;"	f	typeref:typename:pvector<NodeID>
+BCVerifier	src/bc.cc	/^bool BCVerifier(const Graph &g, SourcePicker<Graph> &sp, NodeID num_iters,$/;"	f	typeref:typename:bool
+BENCHMARK_H_	src/benchmark.h	/^#define BENCHMARK_H_$/;"	d
+BENCH_ORDER	benchmark/bench.mk	/^BENCH_ORDER = \\$/;"	m
+BFSVerifier	src/bfs.cc	/^bool BFSVerifier(const Graph &g, NodeID source,$/;"	f	typeref:typename:bool
+BITMAP_H_	src/bitmap.h	/^#define BITMAP_H_$/;"	d
+BUILDER_H_	src/builder.h	/^#define BUILDER_H_$/;"	d
+BUStep	src/bfs.cc	/^int64_t BUStep(const Graph &g, pvector<NodeID> &parent, Bitmap &front,$/;"	f	typeref:typename:int64_t
+BenchmarkKernel	src/benchmark.h	/^void BenchmarkKernel(const CLApp &cli, const GraphT_ &g,$/;"	f	typeref:typename:void
+Bitmap	src/bitmap.h	/^  explicit Bitmap(size_t size) {$/;"	f	class:Bitmap
+Bitmap	src/bitmap.h	/^class Bitmap {$/;"	c
+BitmapToQueue	src/bfs.cc	/^void BitmapToQueue(const Graph &g, const Bitmap &bm,$/;"	f	typeref:typename:void
+Brandes	src/bc.cc	/^pvector<ScoreT> Brandes(const Graph &g, SourcePicker<Graph> &sp,$/;"	f	typeref:typename:pvector<ScoreT>
+Builder	src/benchmark.h	/^typedef BuilderBase<NodeID, NodeID, WeightT> Builder;$/;"	t	typeref:typename:BuilderBase<NodeID,NodeID,WeightT>
+BuilderBase	src/builder.h	/^  explicit BuilderBase(const CLBase &cli) : cli_(cli) {$/;"	f	class:BuilderBase
+BuilderBase	src/builder.h	/^class BuilderBase {$/;"	c
+CCVerifier	src/cc.cc	/^bool CCVerifier(const Graph &g, const pvector<NodeID> &comp) {$/;"	f	typeref:typename:bool
+CCVerifier	src/cc_sv.cc	/^bool CCVerifier(const Graph &g, const pvector<NodeID> &comp) {$/;"	f	typeref:typename:bool
+CLApp	src/command_line.h	/^  CLApp(int argc, char** argv, std::string name) : CLBase(argc, argv, name) {$/;"	f	class:CLApp
+CLApp	src/command_line.h	/^class CLApp : public CLBase {$/;"	c
+CLBase	src/command_line.h	/^  CLBase(int argc, char** argv, std::string name = "") :$/;"	f	class:CLBase
+CLBase	src/command_line.h	/^class CLBase {$/;"	c
+CLConvert	src/command_line.h	/^  CLConvert(int argc, char** argv, std::string name)$/;"	f	class:CLConvert
+CLConvert	src/command_line.h	/^class CLConvert : public CLBase {$/;"	c
+CLDelta	src/command_line.h	/^  CLDelta(int argc, char** argv, std::string name) : CLApp(argc, argv, name) {$/;"	f	class:CLDelta
+CLDelta	src/command_line.h	/^class CLDelta : public CLApp {$/;"	c
+CLIterApp	src/command_line.h	/^  CLIterApp(int argc, char** argv, std::string name, int num_iters) :$/;"	f	class:CLIterApp
+CLIterApp	src/command_line.h	/^class CLIterApp : public CLApp {$/;"	c
+CLPageRank	src/command_line.h	/^  CLPageRank(int argc, char** argv, std::string name, double tolerance,$/;"	f	class:CLPageRank
+CLPageRank	src/command_line.h	/^class CLPageRank : public CLApp {$/;"	c
+COMMAND_LINE_H_	src/command_line.h	/^#define COMMAND_LINE_H_$/;"	d
+CSRGraph	src/graph.h	/^  CSRGraph() : directed_(false), num_nodes_(-1), num_edges_(-1),$/;"	f	class:CSRGraph
+CSRGraph	src/graph.h	/^  CSRGraph(CSRGraph&& other) : directed_(other.directed_),$/;"	f	class:CSRGraph
+CSRGraph	src/graph.h	/^  CSRGraph(int64_t num_nodes, DestID_** index, DestID_* neighs) :$/;"	f	class:CSRGraph
+CSRGraph	src/graph.h	/^  CSRGraph(int64_t num_nodes, DestID_** out_index, DestID_* out_neighs,$/;"	f	class:CSRGraph
+CSRGraph	src/graph.h	/^class CSRGraph {$/;"	c
+CXX_FLAGS	Makefile	/^	CXX_FLAGS = -std=c++11 -xO3 -m64 -xtarget=native$/;"	m
+Compress	src/cc.cc	/^void Compress(const Graph &g, pvector<NodeID>& comp) {$/;"	f	typeref:typename:void
+CountDegrees	src/builder.h	/^  pvector<NodeID_> CountDegrees(const EdgeList &el, bool transpose) {$/;"	f	class:BuilderBase	typeref:typename:pvector<NodeID_>
+CountT	src/bc.cc	/^typedef double CountT;$/;"	t	typeref:typename:double	file:
+DOBFS	src/bfs.cc	/^pvector<NodeID> DOBFS(const Graph &g, NodeID source, bool logging_enabled = false,$/;"	f	typeref:typename:pvector<NodeID>
+DeltaStep	src/sssp.cc	/^pvector<WeightT> DeltaStep(const WGraph &g, NodeID source, WeightT delta,$/;"	f	typeref:typename:pvector<WeightT>
+Edge	src/builder.h	/^  typedef EdgePair<NodeID_, DestID_> Edge;$/;"	t	class:BuilderBase	typeref:typename:EdgePair<NodeID_,DestID_>
+Edge	src/generator.h	/^  typedef EdgePair<NodeID_, DestID_> Edge;$/;"	t	class:Generator	typeref:typename:EdgePair<NodeID_,DestID_>
+Edge	src/reader.h	/^  typedef EdgePair<NodeID_, DestID_> Edge;$/;"	t	class:Reader	typeref:typename:EdgePair<NodeID_,DestID_>
+EdgeList	src/builder.h	/^  typedef pvector<Edge> EdgeList;$/;"	t	class:BuilderBase	typeref:typename:pvector<Edge>
+EdgeList	src/generator.h	/^  typedef pvector<Edge> EdgeList;$/;"	t	class:Generator	typeref:typename:pvector<Edge>
+EdgeList	src/reader.h	/^  typedef pvector<Edge> EdgeList;$/;"	t	class:Reader	typeref:typename:pvector<Edge>
+EdgePair	src/graph.h	/^  EdgePair() {}$/;"	f	struct:EdgePair
+EdgePair	src/graph.h	/^  EdgePair(SrcT u, DstT v) : u(u), v(v) {}$/;"	f	struct:EdgePair
+EdgePair	src/graph.h	/^struct EdgePair {$/;"	s
+Executing the Benchmark	README.md	/^Executing the Benchmark$/;"	s	chapter:GAP Benchmark Suite [![Build Status](https://github.com/sbeamer/gapbs/actions/workflows/c-cpp.yml/badge.svg)](https://github.com/sbeamer/gapbs/actions/workflows/c-cpp.yml)
+FAIL	test/test.mk	/^FAIL = \\033[91mFAIL\\033[0m$/;"	m
+FindMaxNodeID	src/builder.h	/^  NodeID_ FindMaxNodeID(const EdgeList &el) {$/;"	f	class:BuilderBase	typeref:typename:NodeID_
+GAP Benchmark Suite [![Build Status](https://github.com/sbeamer/gapbs/actions/workflows/c-cpp.yml/badge.svg)](https://github.com/sbeamer/gapbs/actions/workflows/c-cpp.yml)	README.md	/^GAP Benchmark Suite [![Build Status](https:\/\/github.com\/sbeamer\/gapbs\/actions\/workflows\/c/;"	c
+GENERATE_KERNEL	test/test.mk	/^GENERATE_KERNEL = bfs$/;"	m
+GENERATOR_H_	src/generator.h	/^#define GENERATOR_H_$/;"	d
+GRAPHS	benchmark/bench.mk	/^GRAPHS = twitter web road kron urand$/;"	m
+GRAPH_DIR	benchmark/bench.mk	/^GRAPH_DIR = benchmark\/graphs$/;"	m
+GRAPH_H_	src/graph.h	/^#define GRAPH_H_$/;"	d
+GenIndex	src/graph.h	/^  static DestID_** GenIndex(const pvector<SGOffset> &offsets, DestID_* neighs) {$/;"	f	class:CSRGraph	typeref:typename:DestID_ **
+GenerateEL	src/generator.h	/^  EdgeList GenerateEL(bool uniform) {$/;"	f	class:Generator	typeref:typename:EdgeList
+Generator	src/generator.h	/^  Generator(int scale, int degree) {$/;"	f	class:Generator
+Generator	src/generator.h	/^class Generator {$/;"	c
+GetSource	src/builder.h	/^  DestID_ GetSource(EdgePair<NodeID_, NodeID_> e) {$/;"	f	class:BuilderBase	typeref:typename:DestID_
+GetSource	src/builder.h	/^  DestID_ GetSource(EdgePair<NodeID_, NodeWeight<NodeID_, WeightT_>> e) {$/;"	f	class:BuilderBase	typeref:typename:DestID_
+GetSuffix	src/reader.h	/^  std::string GetSuffix() {$/;"	f	class:Reader	typeref:typename:std::string
+Graph	src/benchmark.h	/^typedef CSRGraph<NodeID> Graph;$/;"	t	typeref:typename:CSRGraph<NodeID>
+Graph Loading	README.md	/^Graph Loading$/;"	s	chapter:GAP Benchmark Suite [![Build Status](https://github.com/sbeamer/gapbs/actions/workflows/c-cpp.yml/badge.svg)](https://github.com/sbeamer/gapbs/actions/workflows/c-cpp.yml)
+HandleArg	src/command_line.h	/^  void HandleArg(signed char opt, char* opt_arg) override {$/;"	f	class:CLApp	typeref:typename:void
+HandleArg	src/command_line.h	/^  void HandleArg(signed char opt, char* opt_arg) override {$/;"	f	class:CLConvert	typeref:typename:void
+HandleArg	src/command_line.h	/^  void HandleArg(signed char opt, char* opt_arg) override {$/;"	f	class:CLDelta	typeref:typename:void
+HandleArg	src/command_line.h	/^  void HandleArg(signed char opt, char* opt_arg) override {$/;"	f	class:CLIterApp	typeref:typename:void
+HandleArg	src/command_line.h	/^  void HandleArg(signed char opt, char* opt_arg) override {$/;"	f	class:CLPageRank	typeref:typename:void
+HandleArg	src/command_line.h	/^  void virtual HandleArg(signed char opt, char* opt_arg) {$/;"	f	class:CLBase	typeref:typename:void
+How to Cite	README.md	/^How to Cite$/;"	s	chapter:GAP Benchmark Suite [![Build Status](https://github.com/sbeamer/gapbs/actions/workflows/c-cpp.yml/badge.svg)](https://github.com/sbeamer/gapbs/actions/workflows/c-cpp.yml)
+Hybrid	src/tc.cc	/^size_t Hybrid(const Graph &g) {$/;"	f	typeref:typename:size_t
+InitParent	src/bfs.cc	/^pvector<NodeID> InitParent(const Graph &g) {$/;"	f	typeref:typename:pvector<NodeID>
+InsertWeights	src/generator.h	/^  static void InsertWeights(pvector<EdgePair<NodeID_, NodeID_>> &el) {}$/;"	f	class:Generator	typeref:typename:void
+InsertWeights	src/generator.h	/^  static void InsertWeights(pvector<WEdge> &el) {$/;"	f	class:Generator	typeref:typename:void
+KERNELS	Makefile	/^KERNELS = bc bfs cc cc_sv pr pr_spmv sssp tc$/;"	m
+KRON_ARGS	benchmark/bench.mk	/^KRON_ARGS = -g27 -k16$/;"	m
+Kernels Included	README.md	/^Kernels Included$/;"	s	chapter:GAP Benchmark Suite [![Build Status](https://github.com/sbeamer/gapbs/actions/workflows/c-cpp.yml/badge.svg)](https://github.com/sbeamer/gapbs/actions/workflows/c-cpp.yml)
+Link	src/cc.cc	/^void Link(NodeID u, NodeID v, pvector<NodeID>& comp) {$/;"	f	typeref:typename:void
+MakeCSR	src/builder.h	/^  void MakeCSR(const EdgeList &el, bool transpose, DestID_*** index,$/;"	f	class:BuilderBase	typeref:typename:void
+MakeCSRInPlace	src/builder.h	/^  void MakeCSRInPlace(EdgeList &el, DestID_*** index, DestID_** neighs,$/;"	f	class:BuilderBase	typeref:typename:void
+MakeGraph	src/builder.h	/^  CSRGraph<NodeID_, DestID_, invert> MakeGraph() {$/;"	f	class:BuilderBase	typeref:typename:CSRGraph<NodeID_,DestID_,invert>
+MakeGraphFromEL	src/builder.h	/^  CSRGraph<NodeID_, DestID_, invert> MakeGraphFromEL(EdgeList &el) {$/;"	f	class:BuilderBase	typeref:typename:CSRGraph<NodeID_,DestID_,invert>
+MakeRMatEL	src/generator.h	/^  EdgeList MakeRMatEL() {$/;"	f	class:Generator	typeref:typename:EdgeList
+MakeUniformEL	src/generator.h	/^  EdgeList MakeUniformEL() {$/;"	f	class:Generator	typeref:typename:EdgeList
+MemoryCounter	src/util.h	/^      MemoryCounter() {$/;"	f	class:_flexograph_profile::MemoryCounter
+MemoryCounter	src/util.h	/^    class MemoryCounter {$/;"	c	namespace:_flexograph_profile
+Microsecs	src/timer.h	/^  double Microsecs() const {$/;"	f	class:Timer	typeref:typename:double
+Millisecs	src/timer.h	/^  double Millisecs() const {$/;"	f	class:Timer	typeref:typename:double
+Neighborhood	src/graph.h	/^    Neighborhood(NodeID_ n, DestID_** g_index, OffsetT start_offset) :$/;"	f	class:CSRGraph::Neighborhood
+Neighborhood	src/graph.h	/^  class Neighborhood {$/;"	c	class:CSRGraph
+NodeID	src/benchmark.h	/^typedef int32_t NodeID;$/;"	t	typeref:typename:int32_t
+NodeWeight	src/graph.h	/^  NodeWeight() {}$/;"	f	struct:NodeWeight
+NodeWeight	src/graph.h	/^  NodeWeight(NodeID_ v) : v(v), w(1) {}$/;"	f	struct:NodeWeight
+NodeWeight	src/graph.h	/^  NodeWeight(NodeID_ v, WeightT_ w) : v(v), w(w) {}$/;"	f	struct:NodeWeight
+NodeWeight	src/graph.h	/^struct NodeWeight {$/;"	s
+OUTPUT_DIR	benchmark/bench.mk	/^OUTPUT_DIR = benchmark\/out$/;"	m
+OUTPUT_FILES	benchmark/bench.mk	/^OUTPUT_FILES = $(addsuffix .out, $(addprefix $(OUTPUT_DIR)\/, $(BENCH_ORDER)))$/;"	m
+OffsetT	src/graph.h	/^  typedef std::make_unsigned<std::ptrdiff_t>::type OffsetT;$/;"	t	class:CSRGraph	typeref:typename:std::make_unsigned<std::ptrdiff_t>::type
+OrderedCount	src/tc.cc	/^size_t OrderedCount(const Graph &g) {$/;"	f	typeref:typename:size_t
+PAR_FLAG	Makefile	/^	PAR_FLAG = -openmp$/;"	m
+PAR_FLAG	Makefile	/^	PAR_FLAG = -xopenmp$/;"	m
+PAR_FLAG	Makefile	/^PAR_FLAG = -fopenmp$/;"	m
+PASS	test/test.mk	/^PASS = \\033[92mPASS\\033[0m$/;"	m
+PBFS	src/bc.cc	/^void PBFS(const Graph &g, NodeID source, pvector<CountT> &path_counts,$/;"	f	typeref:typename:void
+PLATFORM_ATOMICS_H_	src/platform_atomics.h	/^#define PLATFORM_ATOMICS_H_$/;"	d
+PRVerifier	src/pr.cc	/^bool PRVerifier(const Graph &g, const pvector<ScoreT> &scores,$/;"	f	typeref:typename:bool
+PRVerifier	src/pr_spmv.cc	/^bool PRVerifier(const Graph &g, const pvector<ScoreT> &scores,$/;"	f	typeref:typename:bool
+PVECTOR_H_	src/pvector.h	/^#define PVECTOR_H_$/;"	d
+PageRankPull	src/pr_spmv.cc	/^pvector<ScoreT> PageRankPull(const Graph &g, int max_iters, double epsilon = 0,$/;"	f	typeref:typename:pvector<ScoreT>
+PageRankPullGS	src/pr.cc	/^pvector<ScoreT> PageRankPullGS(const Graph &g, int max_iters, double epsilon=0,$/;"	f	typeref:typename:pvector<ScoreT>
+ParallelPrefixSum	src/builder.h	/^  pvector<SGOffset> ParallelPrefixSum(const pvector<NodeID_> &degrees) {$/;"	f	class:BuilderBase	typeref:typename:pvector<SGOffset>
+ParseArgs	src/command_line.h	/^  bool ParseArgs() {$/;"	f	class:CLBase	typeref:typename:bool
+PermuteIDs	src/generator.h	/^  void PermuteIDs(EdgeList &el) {$/;"	f	class:Generator	typeref:typename:void
+PickNext	src/benchmark.h	/^  NodeID PickNext() {$/;"	f	class:SourcePicker	typeref:typename:NodeID
+PrefixSum	src/builder.h	/^  pvector<SGOffset> PrefixSum(const pvector<NodeID_> &degrees) {$/;"	f	class:BuilderBase	typeref:typename:pvector<SGOffset>
+PrintBFSStats	src/bfs.cc	/^void PrintBFSStats(const Graph &g, const pvector<NodeID> &bfs_tree) {$/;"	f	typeref:typename:void
+PrintCompStats	src/cc.cc	/^void PrintCompStats(const Graph &g, const pvector<NodeID> &comp) {$/;"	f	typeref:typename:void
+PrintCompStats	src/cc_sv.cc	/^void PrintCompStats(const Graph &g, const pvector<NodeID> &comp) {$/;"	f	typeref:typename:void
+PrintLabel	src/util.h	/^void PrintLabel(const std::string &label, const std::string &val) {$/;"	f	typeref:typename:void
+PrintSSSPStats	src/sssp.cc	/^void PrintSSSPStats(const WGraph &g, const pvector<WeightT> &dist) {$/;"	f	typeref:typename:void
+PrintStats	src/graph.h	/^  void PrintStats() const {$/;"	f	class:CSRGraph	typeref:typename:void
+PrintStep	src/util.h	/^void PrintStep(const std::string &s, double seconds, int64_t count = -1) {$/;"	f	typeref:typename:void
+PrintStep	src/util.h	/^void PrintStep(const std::string &s, int64_t count) {$/;"	f	typeref:typename:void
+PrintStep	src/util.h	/^void PrintStep(int step, double seconds, int64_t count = -1) {$/;"	f	typeref:typename:void
+PrintTime	src/util.h	/^void PrintTime(const std::string &s, double seconds) {$/;"	f	typeref:typename:void
+PrintTopScores	src/bc.cc	/^void PrintTopScores(const Graph &g, const pvector<ScoreT> &scores) {$/;"	f	typeref:typename:void
+PrintTopScores	src/pr.cc	/^void PrintTopScores(const Graph &g, const pvector<ScoreT> &scores) {$/;"	f	typeref:typename:void
+PrintTopScores	src/pr_spmv.cc	/^void PrintTopScores(const Graph &g, const pvector<ScoreT> &scores) {$/;"	f	typeref:typename:void
+PrintTopology	src/graph.h	/^  void PrintTopology() const {$/;"	f	class:CSRGraph	typeref:typename:void
+PrintTriangleStats	src/tc.cc	/^void PrintTriangleStats(const Graph &g, size_t total_triangles) {$/;"	f	typeref:typename:void
+PrintUsage	src/command_line.h	/^  void PrintUsage() {$/;"	f	class:CLBase	typeref:typename:void
+QueueBuffer	src/sliding_queue.h	/^  explicit QueueBuffer(SlidingQueue<T> &master, size_t given_size = 16384)$/;"	f	class:QueueBuffer
+QueueBuffer	src/sliding_queue.h	/^class QueueBuffer {$/;"	c
+QueueToBitmap	src/bfs.cc	/^void QueueToBitmap(const SlidingQueue<NodeID> &queue, Bitmap &bm) {$/;"	f	typeref:typename:void
+Quick Start	README.md	/^Quick Start$/;"	s	chapter:GAP Benchmark Suite [![Build Status](https://github.com/sbeamer/gapbs/actions/workflows/c-cpp.yml/badge.svg)](https://github.com/sbeamer/gapbs/actions/workflows/c-cpp.yml)
+RAW_GRAPH_DIR	benchmark/bench.mk	/^RAW_GRAPH_DIR = benchmark\/graphs\/raw$/;"	m
+READER_H_	src/reader.h	/^#define READER_H_$/;"	d
+ROAD_URL	benchmark/bench.mk	/^ROAD_URL = http:\/\/www.dis.uniroma1.it\/challenge9\/data\/USA-road-d\/USA-road-d.USA.gr.gz$/;"	m
+Range	src/util.h	/^  Range(T_ from, T_ to) : from_(from), to_(to) {}$/;"	f	class:Range
+Range	src/util.h	/^  explicit Range(T_ to) : from_(0), to_(to) {}$/;"	f	class:Range
+Range	src/util.h	/^class Range{$/;"	c
+RangeIter	src/util.h	/^  explicit RangeIter(T_ x) : x_(x) {}$/;"	f	class:RangeIter
+RangeIter	src/util.h	/^class RangeIter {$/;"	c
+ReadFile	src/reader.h	/^  EdgeList ReadFile(bool &needs_weights) {$/;"	f	class:Reader	typeref:typename:EdgeList
+ReadInEL	src/reader.h	/^  EdgeList ReadInEL(std::ifstream &in) {$/;"	f	class:Reader	typeref:typename:EdgeList
+ReadInGR	src/reader.h	/^  EdgeList ReadInGR(std::ifstream &in) {$/;"	f	class:Reader	typeref:typename:EdgeList
+ReadInMTX	src/reader.h	/^  EdgeList ReadInMTX(std::ifstream &in, bool &needs_weights) {$/;"	f	class:Reader	typeref:typename:EdgeList
+ReadInMetis	src/reader.h	/^  EdgeList ReadInMetis(std::ifstream &in, bool &needs_weights) {$/;"	f	class:Reader	typeref:typename:EdgeList
+ReadInWEL	src/reader.h	/^  EdgeList ReadInWEL(std::ifstream &in) {$/;"	f	class:Reader	typeref:typename:EdgeList
+ReadSerializedGraph	src/reader.h	/^  CSRGraph<NodeID_, DestID_, invert> ReadSerializedGraph() {$/;"	f	class:Reader	typeref:typename:CSRGraph<NodeID_,DestID_,invert>
+Reader	src/reader.h	/^  explicit Reader(std::string filename) : filename_(filename) {}$/;"	f	class:Reader
+Reader	src/reader.h	/^class Reader {$/;"	c
+RelabelByDegree	src/builder.h	/^  CSRGraph<NodeID_, DestID_, invert> RelabelByDegree($/;"	f	class:BuilderBase	typeref:typename:CSRGraph<NodeID_,DestID_,invert>
+RelaxEdges	src/sssp.cc	/^void RelaxEdges(const WGraph &g, NodeID u, WeightT delta,$/;"	f	typeref:typename:void
+ReleaseResources	src/graph.h	/^  void ReleaseResources() {$/;"	f	class:CSRGraph	typeref:typename:void
+ReleaseResources	src/pvector.h	/^  void ReleaseResources(){$/;"	f	class:pvector	typeref:typename:void
+SGEdge	src/graph.h	/^typedef EdgePair<SGID> SGEdge;$/;"	t	typeref:typename:EdgePair<SGID>
+SGID	src/graph.h	/^typedef int32_t SGID;$/;"	t	typeref:typename:int32_t
+SGOffset	src/graph.h	/^typedef int64_t SGOffset;$/;"	t	typeref:typename:int64_t
+SLIDING_QUEUE_H_	src/sliding_queue.h	/^#define SLIDING_QUEUE_H_$/;"	d
+SSSPVerifier	src/sssp.cc	/^bool SSSPVerifier(const WGraph &g, NodeID source,$/;"	f	typeref:typename:bool
+SSSP_ARGS	benchmark/bench.mk	/^SSSP_ARGS = -n64$/;"	m
+SUITE	Makefile	/^SUITE = $(KERNELS) converter$/;"	m
+SampleFrequentElement	src/cc.cc	/^NodeID SampleFrequentElement(const pvector<NodeID>& comp,$/;"	f	typeref:typename:NodeID
+ScoreT	src/bc.cc	/^typedef float ScoreT;$/;"	t	typeref:typename:float	file:
+ScoreT	src/pr.cc	/^typedef float ScoreT;$/;"	t	typeref:typename:float	file:
+ScoreT	src/pr_spmv.cc	/^typedef float ScoreT;$/;"	t	typeref:typename:float	file:
+Seconds	src/timer.h	/^  double Seconds() const {$/;"	f	class:Timer	typeref:typename:double
+ShiloachVishkin	src/cc_sv.cc	/^pvector<NodeID> ShiloachVishkin(const Graph &g) {$/;"	f	typeref:typename:pvector<NodeID>
+SlidingQueue	src/sliding_queue.h	/^  explicit SlidingQueue(size_t shared_size) {$/;"	f	class:SlidingQueue
+SlidingQueue	src/sliding_queue.h	/^class SlidingQueue {$/;"	c
+SourcePicker	src/benchmark.h	/^  explicit SourcePicker(const GraphT_ &g, NodeID given_source = -1)$/;"	f	class:SourcePicker
+SourcePicker	src/benchmark.h	/^class SourcePicker {$/;"	c
+Spack	README.md	/^Spack$/;"	s	chapter:GAP Benchmark Suite [![Build Status](https://github.com/sbeamer/gapbs/actions/workflows/c-cpp.yml/badge.svg)](https://github.com/sbeamer/gapbs/actions/workflows/c-cpp.yml)
+SquishCSR	src/builder.h	/^  void SquishCSR(const CSRGraph<NodeID_, DestID_, invert> &g, bool transpose,$/;"	f	class:BuilderBase	typeref:typename:void
+SquishGraph	src/builder.h	/^  CSRGraph<NodeID_, DestID_, invert> SquishGraph($/;"	f	class:BuilderBase	typeref:typename:CSRGraph<NodeID_,DestID_,invert>
+Start	src/timer.h	/^  void Start() {$/;"	f	class:Timer	typeref:typename:void
+Stop	src/timer.h	/^  void Stop() {$/;"	f	class:Timer	typeref:typename:void
+TCVerifier	src/tc.cc	/^bool TCVerifier(const Graph &g, size_t test_total) {$/;"	f	typeref:typename:bool
+TDStep	src/bfs.cc	/^int64_t TDStep(const Graph &g, pvector<NodeID> &parent,$/;"	f	typeref:typename:int64_t
+TEST_GRAPH	test/test.mk	/^TEST_GRAPH ?= g10$/;"	m
+TIMER_H_	src/timer.h	/^#define TIMER_H_$/;"	d
+TIME_OP	src/timer.h	/^#define TIME_OP(/;"	d
+TIME_PRINT	src/util.h	/^#define TIME_PRINT(/;"	d
+TWITTER_URL	benchmark/bench.mk	/^TWITTER_URL = https:\/\/github.com\/ANLAB-KAIST\/traces\/releases\/download\/twitter_rv.net\/twi/;"	m
+Timer	src/timer.h	/^  Timer() {}$/;"	f	class:Timer
+Timer	src/timer.h	/^class Timer {$/;"	c
+To Learn More	README.md	/^To Learn More$/;"	s	chapter:GAP Benchmark Suite [![Build Status](https://github.com/sbeamer/gapbs/actions/workflows/c-cpp.yml/badge.svg)](https://github.com/sbeamer/gapbs/actions/workflows/c-cpp.yml)
+TopK	src/benchmark.h	/^std::vector<std::pair<ValT, KeyT>> TopK($/;"	f	typeref:typename:std::vector<std::pair<ValT,KeyT>>
+URAND_ARGS	benchmark/bench.mk	/^URAND_ARGS = -u27 -k16$/;"	m
+UTIL_H_	src/util.h	/^#define UTIL_H_$/;"	d
+UniDist	src/generator.h	/^  UniDist(NodeID_ max_value, rng_t_ &rng): rng_(rng) {$/;"	f	class:UniDist
+UniDist	src/generator.h	/^class UniDist {$/;"	c
+VerifyUnimplemented	src/benchmark.h	/^bool VerifyUnimplemented(...) {$/;"	f	typeref:typename:bool
+VertexOffsets	src/graph.h	/^  pvector<SGOffset> VertexOffsets(bool in_graph = false) const {$/;"	f	class:CSRGraph	typeref:typename:pvector<SGOffset>
+WEB_URL	benchmark/bench.mk	/^WEB_URL = https:\/\/sparse.tamu.edu\/MM\/LAW\/sk-2005.tar.gz$/;"	m
+WEdge	src/generator.h	/^  typedef EdgePair<NodeID_, NodeWeight<NodeID_, WeightT_>> WEdge;$/;"	t	class:Generator	typeref:typename:EdgePair<NodeID_,NodeWeight<NodeID_,WeightT_>>
+WGraph	src/benchmark.h	/^typedef CSRGraph<NodeID, WNode> WGraph;$/;"	t	typeref:typename:CSRGraph<NodeID,WNode>
+WN	src/sssp.cc	/^  typedef pair<WeightT, NodeID> WN;$/;"	t	function:SSSPVerifier	typeref:typename:pair<WeightT,NodeID>	file:
+WNode	src/benchmark.h	/^typedef NodeWeight<NodeID, WeightT> WNode;$/;"	t	typeref:typename:NodeWeight<NodeID,WeightT>
+WRITER_H_	src/writer.h	/^#define WRITER_H_$/;"	d
+Ways to Contribute	CONTRIBUTING.md	/^Ways to Contribute$/;"	c
+WeightT	src/benchmark.h	/^typedef double WeightT;$/;"	t	typeref:typename:double
+WeightedBuilder	src/benchmark.h	/^typedef BuilderBase<NodeID, WNode, WeightT> WeightedBuilder;$/;"	t	typeref:typename:BuilderBase<NodeID,WNode,WeightT>
+WeightedWriter	src/benchmark.h	/^typedef WriterBase<NodeID, WNode> WeightedWriter;$/;"	t	typeref:typename:WriterBase<NodeID,WNode>
+WorthRelabelling	src/tc.cc	/^bool WorthRelabelling(const Graph &g) {$/;"	f	typeref:typename:bool
+WriteEL	src/writer.h	/^  void WriteEL(std::fstream &out) {$/;"	f	class:WriterBase	typeref:typename:void
+WriteGraph	src/writer.h	/^  void WriteGraph(std::string filename, bool serialized = false) {$/;"	f	class:WriterBase	typeref:typename:void
+WriteSerializedGraph	src/writer.h	/^  void WriteSerializedGraph(std::fstream &out) {$/;"	f	class:WriterBase	typeref:typename:void
+Writer	src/benchmark.h	/^typedef WriterBase<NodeID, NodeID> Writer;$/;"	t	typeref:typename:WriterBase<NodeID,NodeID>
+WriterBase	src/writer.h	/^  explicit WriterBase(CSRGraph<NodeID_, DestID_> &g) : g_(g) {}$/;"	f	class:WriterBase
+WriterBase	src/writer.h	/^class WriterBase {$/;"	c
+_GLIBCXX_PARALLEL	src/tc.cc	/^  #define _GLIBCXX_PARALLEL$/;"	d	file:
+__anon514d0f6b0102	src/bfs.cc	/^  auto BFSBound = [&sp,&cli] (const Graph &g) {$/;"	f	function:main	file:
+__anon514d0f6b0202	src/bfs.cc	/^  auto VerifierBound = [&vsp] (const Graph &g, const pvector<NodeID> &parent) {$/;"	f	function:main	file:
+__anon596b68b90102	src/builder.h	/^    auto self_loop = [](Edge e){ return e.u == e.v; };$/;"	f	function:BuilderBase::MakeCSRInPlace	file:
+__anon5ecd51f70102	src/pr_spmv.cc	/^  auto PRBound = [&cli] (const Graph &g) {$/;"	f	function:main	file:
+__anon5ecd51f70202	src/pr_spmv.cc	/^  auto VerifierBound = [&cli] (const Graph &g, const pvector<ScoreT> &scores) {$/;"	f	function:main	file:
+__anonb4e08a350102	src/bc.cc	/^  auto BCBound = [&sp, &cli] (const Graph &g) {$/;"	f	function:main	file:
+__anonb4e08a350202	src/bc.cc	/^                                     const pvector<ScoreT> &scores) {$/;"	f	function:main	file:
+__anonb4f2a2b60102	src/cc.cc	/^    [](const kvp_type& a, const kvp_type& b) { return a.second < b.second; });$/;"	f	function:SampleFrequentElement	file:
+__anonb4f2a2b60202	src/cc.cc	/^  auto CCBound = [&cli](const Graph& gr){ return Afforest(gr, cli.logging_en()); };$/;"	f	function:main	file:
+__anonb5e61af20102	src/pr.cc	/^  auto PRBound = [&cli] (const Graph &g) {$/;"	f	function:main	file:
+__anonb5e61af20202	src/pr.cc	/^  auto VerifierBound = [&cli] (const Graph &g, const pvector<ScoreT> &scores) {$/;"	f	function:main	file:
+__anonb60365b90102	src/sssp.cc	/^  auto NotInf = [](WeightT d) { return d != kDistInf; };$/;"	f	function:PrintSSSPStats	file:
+__anonb60365b90202	src/sssp.cc	/^  auto SSSPBound = [&sp, &cli] (const WGraph &g) {$/;"	f	function:main	file:
+__anonb60365b90302	src/sssp.cc	/^  auto VerifierBound = [&vsp] (const WGraph &g, const pvector<WeightT> &dist) {$/;"	f	function:main	file:
+__inblock	src/util.h	/^      uint64_t __inblock;$/;"	m	class:_flexograph_profile::MemoryCounter	typeref:typename:uint64_t
+__maj_faults	src/util.h	/^      uint64_t __maj_faults;$/;"	m	class:_flexograph_profile::MemoryCounter	typeref:typename:uint64_t
+__memory	src/util.h	/^      struct rusage __memory;$/;"	m	class:_flexograph_profile::MemoryCounter	typeref:struct:rusage
+__min_faults	src/util.h	/^      uint64_t __min_faults;$/;"	m	class:_flexograph_profile::MemoryCounter	typeref:typename:uint64_t
+__oublock	src/util.h	/^      uint64_t __oublock;$/;"	m	class:_flexograph_profile::MemoryCounter	typeref:typename:uint64_t
+__previous_mem	src/util.h	/^      uint64_t __previous_mem;$/;"	m	class:_flexograph_profile::MemoryCounter	typeref:typename:uint64_t
+_flexograph_profile	src/util.h	/^namespace _flexograph_profile {$/;"	n
+all	Makefile	/^all: $(SUITE)$/;"	t
+argc_	src/command_line.h	/^  int argc_;$/;"	m	class:CLBase	typeref:typename:int
+argv_	src/command_line.h	/^  char** argv_;$/;"	m	class:CLBase	typeref:typename:char **
+begin	src/graph.h	/^    iterator begin() { return g_index_[n_] + start_offset_; }$/;"	f	class:CSRGraph::Neighborhood	typeref:typename:iterator
+begin	src/pvector.h	/^  iterator begin() const {$/;"	f	class:pvector	typeref:typename:iterator
+begin	src/sliding_queue.h	/^  iterator begin() const {$/;"	f	class:SlidingQueue	typeref:typename:iterator
+begin	src/util.h	/^  RangeIter<T_> begin() const { return RangeIter<T_>(from_); }$/;"	f	class:Range	typeref:typename:RangeIter<T_>
+bench-graphs	benchmark/bench.mk	/^bench-graphs: $(RAW_GRAPH_DIR) $(ALL_GRAPHS_WITH_PATHS)$/;"	t
+bench-run	benchmark/bench.mk	/^bench-run: $(OUTPUT_DIR) $(OUTPUT_FILES)$/;"	t
+bit_offset	src/bitmap.h	/^  static uint64_t bit_offset(size_t n) { return n & (kBitsPerWord - 1); }$/;"	f	class:Bitmap	typeref:typename:uint64_t
+block_size	src/generator.h	/^  static const int64_t block_size = 1<<18;$/;"	m	class:Generator	typeref:typename:const int64_t
+capacity	src/pvector.h	/^  size_t capacity() const {$/;"	f	class:pvector	typeref:typename:size_t
+clean	Makefile	/^clean:$/;"	t
+clear	src/pvector.h	/^  void clear() {$/;"	f	class:pvector	typeref:typename:void
+cli_	src/builder.h	/^  const CLBase &cli_;$/;"	m	class:BuilderBase	typeref:typename:const CLBase &
+compare_and_swap	src/platform_atomics.h	/^    bool compare_and_swap(T &x, const T &old_val, const T &new_val) {$/;"	f	typeref:typename:bool
+compare_and_swap	src/platform_atomics.h	/^    bool compare_and_swap(double &x, const double &old_val, const double &new_val) {$/;"	f	typeref:typename:bool
+compare_and_swap	src/platform_atomics.h	/^    bool compare_and_swap(float &x, const float &old_val, const float &new_val) {$/;"	f	typeref:typename:bool
+compare_and_swap	src/platform_atomics.h	/^    bool compare_and_swap(int32_t &x, const int32_t &old_val, const int32_t &new_val) {$/;"	f	typeref:typename:bool
+compare_and_swap	src/platform_atomics.h	/^    bool compare_and_swap(int64_t &x, const int64_t &old_val, const int64_t &new_val) {$/;"	f	typeref:typename:bool
+compare_and_swap	src/platform_atomics.h	/^    bool compare_and_swap(uint32_t &x, const uint32_t &old_val, const uint32_t &new_val) {$/;"	f	typeref:typename:bool
+compare_and_swap	src/platform_atomics.h	/^    bool compare_and_swap(uint64_t &x, const uint64_t &old_val, const uint64_t &new_val) {$/;"	f	typeref:typename:bool
+compare_and_swap	src/platform_atomics.h	/^  bool compare_and_swap(T &x, const T &old_val, const T &new_val) {$/;"	f	typeref:typename:bool
+cutoff_	src/generator.h	/^  uNodeID_ cutoff_;$/;"	m	class:UniDist	typeref:typename:uNodeID_
+data	src/pvector.h	/^  T_* data() const {$/;"	f	class:pvector	typeref:typename:T_ *
+degree	src/command_line.h	/^  int degree() const { return degree_; }$/;"	f	class:CLBase	typeref:typename:int
+degree_	src/command_line.h	/^  int degree_ = 16;$/;"	m	class:CLBase	typeref:typename:int
+degree_node_p	src/builder.h	/^    typedef std::pair<int64_t, NodeID_> degree_node_p;$/;"	t	function:BuilderBase::RelabelByDegree	typeref:typename:std::pair<int64_t,NodeID_>
+delta	src/command_line.h	/^  WeightT_ delta() const { return delta_; }$/;"	f	class:CLDelta	typeref:typename:WeightT_
+delta_	src/command_line.h	/^  WeightT_ delta_ = 1;$/;"	m	class:CLDelta	typeref:typename:WeightT_
+directed	src/graph.h	/^  bool directed() const {$/;"	f	class:CSRGraph	typeref:typename:bool
+directed_	src/graph.h	/^  bool directed_;$/;"	m	class:CSRGraph	typeref:typename:bool
+do_analysis	src/command_line.h	/^  bool do_analysis() const { return do_analysis_; }$/;"	f	class:CLApp	typeref:typename:bool
+do_analysis_	src/command_line.h	/^  bool do_analysis_ = false;$/;"	m	class:CLApp	typeref:typename:bool
+do_verify	src/command_line.h	/^  bool do_verify() const { return do_verify_; }$/;"	f	class:CLApp	typeref:typename:bool
+do_verify_	src/command_line.h	/^  bool do_verify_ = false;$/;"	m	class:CLApp	typeref:typename:bool
+elapsed_time_	src/timer.h	/^  std::chrono::high_resolution_clock::time_point start_time_, elapsed_time_;$/;"	m	class:Timer	typeref:typename:std::chrono::high_resolution_clock::time_point
+empty	src/pvector.h	/^  bool empty() {$/;"	f	class:pvector	typeref:typename:bool
+empty	src/sliding_queue.h	/^  bool empty() const {$/;"	f	class:SlidingQueue	typeref:typename:bool
+enable_logging_	src/command_line.h	/^  bool enable_logging_ = false;$/;"	m	class:CLApp	typeref:typename:bool
+end	src/graph.h	/^    iterator end()   { return g_index_[n_+1]; }$/;"	f	class:CSRGraph::Neighborhood	typeref:typename:iterator
+end	src/pvector.h	/^  iterator end() const {$/;"	f	class:pvector	typeref:typename:iterator
+end	src/sliding_queue.h	/^  iterator end() const {$/;"	f	class:SlidingQueue	typeref:typename:iterator
+end	src/util.h	/^  RangeIter<T_> end() const { return RangeIter<T_>(to_); }$/;"	f	class:Range	typeref:typename:RangeIter<T_>
+end_	src/bitmap.h	/^  uint64_t *end_;$/;"	m	class:Bitmap	typeref:typename:uint64_t *
+end_capacity_	src/pvector.h	/^  T_* end_capacity_;$/;"	m	class:pvector	typeref:typename:T_ *
+end_size_	src/pvector.h	/^  T_* end_size_;$/;"	m	class:pvector	typeref:typename:T_ *
+fetch_and_add	src/platform_atomics.h	/^    int32_t fetch_and_add(int32_t &x, int32_t inc) {$/;"	f	typeref:typename:int32_t
+fetch_and_add	src/platform_atomics.h	/^    int64_t fetch_and_add(int64_t &x, int64_t inc) {$/;"	f	typeref:typename:int64_t
+fetch_and_add	src/platform_atomics.h	/^    uint32_t fetch_and_add(uint32_t &x, uint32_t inc) {$/;"	f	typeref:typename:uint32_t
+fetch_and_add	src/platform_atomics.h	/^    uint64_t fetch_and_add(uint64_t &x, uint64_t inc) {$/;"	f	typeref:typename:uint64_t
+filename	src/command_line.h	/^  std::string filename() const { return filename_; }$/;"	f	class:CLBase	typeref:typename:std::string
+filename_	src/command_line.h	/^  std::string filename_ = "";$/;"	m	class:CLBase	typeref:typename:std::string
+filename_	src/reader.h	/^  std::string filename_;$/;"	m	class:Reader	typeref:typename:std::string
+filename_	src/writer.h	/^  std::string filename_;$/;"	m	class:WriterBase	typeref:typename:std::string
+fill	src/pvector.h	/^  void fill(T_ init_val) {$/;"	f	class:pvector	typeref:typename:void
+flush	src/sliding_queue.h	/^  void flush() {$/;"	f	class:QueueBuffer	typeref:typename:void
+from_	src/util.h	/^  T_ from_;$/;"	m	class:Range	typeref:typename:T_
+g_	src/benchmark.h	/^  const GraphT_ &g_;$/;"	m	class:SourcePicker	typeref:typename:const GraphT_ &
+g_	src/writer.h	/^  CSRGraph<NodeID_, DestID_> &g_;$/;"	m	class:WriterBase	typeref:typename:CSRGraph<NodeID_,DestID_> &
+g_index_	src/graph.h	/^    DestID_** g_index_;$/;"	m	class:CSRGraph::Neighborhood	typeref:typename:DestID_ **
+get_args_	src/command_line.h	/^  std::string get_args_ = "f:g:hk:su:m";$/;"	m	class:CLBase	typeref:typename:std::string
+get_bit	src/bitmap.h	/^  bool get_bit(size_t pos) const {$/;"	f	class:Bitmap	typeref:typename:bool
+given_source_	src/benchmark.h	/^  NodeID given_source_;$/;"	m	class:SourcePicker	typeref:typename:NodeID
+growth_factor	src/pvector.h	/^  static const size_t growth_factor = 2;$/;"	m	class:pvector	typeref:typename:const size_t
+help_strings_	src/command_line.h	/^  std::vector<std::string> help_strings_;$/;"	m	class:CLBase	typeref:typename:std::vector<std::string>
+in	src/sliding_queue.h	/^  size_t in;$/;"	m	class:QueueBuffer	typeref:typename:size_t
+in_degree	src/graph.h	/^  int64_t in_degree(NodeID_ v) const {$/;"	f	class:CSRGraph	typeref:typename:int64_t
+in_index_	src/graph.h	/^  DestID_** in_index_;$/;"	m	class:CSRGraph	typeref:typename:DestID_ **
+in_neigh	src/graph.h	/^  Neighborhood in_neigh(NodeID_ n, OffsetT start_offset = 0) const {$/;"	f	class:CSRGraph	typeref:typename:Neighborhood
+in_neighbors_	src/graph.h	/^  DestID_*  in_neighbors_;$/;"	m	class:CSRGraph	typeref:typename:DestID_ *
+in_place	src/command_line.h	/^  bool in_place() const { return in_place_; }$/;"	f	class:CLBase	typeref:typename:bool
+in_place_	src/builder.h	/^  bool in_place_ = false;$/;"	m	class:BuilderBase	typeref:typename:bool
+in_place_	src/command_line.h	/^  bool in_place_ = false;$/;"	m	class:CLBase	typeref:typename:bool
+iterator	src/graph.h	/^    typedef DestID_* iterator;$/;"	t	class:CSRGraph::Neighborhood	typeref:typename:DestID_ *
+iterator	src/pvector.h	/^  typedef T_* iterator;$/;"	t	class:pvector	typeref:typename:T_ *
+iterator	src/sliding_queue.h	/^  typedef T* iterator;$/;"	t	class:SlidingQueue	typeref:typename:T *
+kBinSizeThreshold	src/sssp.cc	/^const size_t kBinSizeThreshold = 1000;$/;"	v	typeref:typename:const size_t
+kBitsPerWord	src/bitmap.h	/^  static const uint64_t kBitsPerWord = 64;$/;"	m	class:Bitmap	typeref:typename:const uint64_t
+kDamp	src/pr.cc	/^const float kDamp = 0.85;$/;"	v	typeref:typename:const float
+kDamp	src/pr_spmv.cc	/^const float kDamp = 0.85;$/;"	v	typeref:typename:const float
+kDistInf	src/sssp.cc	/^const WeightT kDistInf = numeric_limits<WeightT>::max()\/2;$/;"	v	typeref:typename:const WeightT
+kMaxBin	src/sssp.cc	/^const size_t kMaxBin = numeric_limits<size_t>::max()\/2;$/;"	v	typeref:typename:const size_t
+kRandSeed	src/util.h	/^static const int64_t kRandSeed = 27491095;$/;"	v	typeref:typename:const int64_t
+kvp_type	src/cc.cc	/^  using kvp_type = std::unordered_map<NodeID, int>::value_type;$/;"	t	function:SampleFrequentElement	typeref:typename:std::unordered_map<NodeID,int>::value_type	file:
+leak	src/pvector.h	/^  void leak() {$/;"	f	class:pvector	typeref:typename:void
+local_queue	src/sliding_queue.h	/^  T *local_queue;$/;"	m	class:QueueBuffer	typeref:typename:T *
+local_size	src/sliding_queue.h	/^  const size_t local_size;$/;"	m	class:QueueBuffer	typeref:typename:const size_t
+logging_en	src/command_line.h	/^  bool logging_en() const { return enable_logging_; }$/;"	f	class:CLApp	typeref:typename:bool
+main	src/bc.cc	/^int main(int argc, char* argv[]) {$/;"	f	typeref:typename:int
+main	src/bfs.cc	/^int main(int argc, char* argv[]) {$/;"	f	typeref:typename:int
+main	src/cc.cc	/^int main(int argc, char* argv[]) {$/;"	f	typeref:typename:int
+main	src/cc_sv.cc	/^int main(int argc, char* argv[]) {$/;"	f	typeref:typename:int
+main	src/converter.cc	/^int main(int argc, char* argv[]) {$/;"	f	typeref:typename:int
+main	src/pr.cc	/^int main(int argc, char* argv[]) {$/;"	f	typeref:typename:int
+main	src/pr_spmv.cc	/^int main(int argc, char* argv[]) {$/;"	f	typeref:typename:int
+main	src/sssp.cc	/^int main(int argc, char* argv[]) {$/;"	f	typeref:typename:int
+main	src/tc.cc	/^int main(int argc, char* argv[]) {$/;"	f	typeref:typename:int
+max_iters	src/command_line.h	/^  int max_iters() const { return max_iters_; }$/;"	f	class:CLPageRank	typeref:typename:int
+max_iters_	src/command_line.h	/^  int max_iters_;$/;"	m	class:CLPageRank	typeref:typename:int
+mod_	src/generator.h	/^  uNodeID_ mod_;$/;"	m	class:UniDist	typeref:typename:uNodeID_
+n_	src/graph.h	/^    NodeID_ n_;$/;"	m	class:CSRGraph::Neighborhood	typeref:typename:NodeID_
+name_	src/command_line.h	/^  std::string name_;$/;"	m	class:CLBase	typeref:typename:std::string
+needs_weights_	src/builder.h	/^  bool needs_weights_;$/;"	m	class:BuilderBase	typeref:typename:bool
+no_mod_	src/generator.h	/^  bool no_mod_;$/;"	m	class:UniDist	typeref:typename:bool
+num_edges	src/graph.h	/^  int64_t num_edges() const {$/;"	f	class:CSRGraph	typeref:typename:int64_t
+num_edges_	src/generator.h	/^  int64_t num_edges_;$/;"	m	class:Generator	typeref:typename:int64_t
+num_edges_	src/graph.h	/^  int64_t num_edges_;$/;"	m	class:CSRGraph	typeref:typename:int64_t
+num_edges_directed	src/graph.h	/^  int64_t num_edges_directed() const {$/;"	f	class:CSRGraph	typeref:typename:int64_t
+num_iters	src/command_line.h	/^  int num_iters() const { return num_iters_; }$/;"	f	class:CLIterApp	typeref:typename:int
+num_iters_	src/command_line.h	/^  int num_iters_;$/;"	m	class:CLIterApp	typeref:typename:int
+num_nodes	src/graph.h	/^  int64_t num_nodes() const {$/;"	f	class:CSRGraph	typeref:typename:int64_t
+num_nodes_	src/builder.h	/^  int64_t num_nodes_ = -1;$/;"	m	class:BuilderBase	typeref:typename:int64_t
+num_nodes_	src/generator.h	/^  int64_t num_nodes_;$/;"	m	class:Generator	typeref:typename:int64_t
+num_nodes_	src/graph.h	/^  int64_t num_nodes_;$/;"	m	class:CSRGraph	typeref:typename:int64_t
+num_trials	src/command_line.h	/^  int num_trials() const { return num_trials_; }$/;"	f	class:CLApp	typeref:typename:int
+num_trials_	src/command_line.h	/^  int num_trials_ = 16;$/;"	m	class:CLApp	typeref:typename:int
+operator !=	src/util.h	/^  bool operator!=(RangeIter const& other) const { return x_ != other.x_; }$/;"	f	class:RangeIter	typeref:typename:bool
+operator ()	src/generator.h	/^  NodeID_ operator()() {$/;"	f	class:UniDist	typeref:typename:NodeID_
+operator *	src/util.h	/^  T_ const& operator*() const { return x_; }$/;"	f	class:RangeIter	typeref:typename:T_ const &
+operator ++	src/util.h	/^  RangeIter& operator++() {$/;"	f	class:RangeIter	typeref:typename:RangeIter &
+operator <	src/graph.h	/^  bool operator< (const EdgePair& rhs) const {$/;"	f	struct:EdgePair	typeref:typename:bool
+operator <	src/graph.h	/^  bool operator< (const NodeWeight& rhs) const {$/;"	f	struct:NodeWeight	typeref:typename:bool
+operator <<	src/graph.h	/^std::ostream& operator<<(std::ostream& os,$/;"	f	typeref:typename:std::ostream &
+operator =	src/graph.h	/^  CSRGraph& operator=(CSRGraph&& other) {$/;"	f	class:CSRGraph	typeref:typename:CSRGraph &
+operator =	src/pvector.h	/^  pvector& operator= (pvector &&other) {$/;"	f	class:pvector	typeref:typename:pvector &
+operator ==	src/graph.h	/^  bool operator== (const EdgePair& rhs) const {$/;"	f	struct:EdgePair	typeref:typename:bool
+operator ==	src/graph.h	/^  bool operator== (const NodeID_& rhs) const {$/;"	f	struct:NodeWeight	typeref:typename:bool
+operator ==	src/graph.h	/^  bool operator== (const NodeWeight& rhs) const {$/;"	f	struct:NodeWeight	typeref:typename:bool
+operator >>	src/graph.h	/^std::istream& operator>>(std::istream& is, NodeWeight<NodeID_, WeightT_>& nw) {$/;"	f	typeref:typename:std::istream &
+operator NodeID_	src/graph.h	/^  operator NodeID_() {$/;"	f	struct:NodeWeight
+operator []	src/pvector.h	/^  T_& operator[](size_t n) {$/;"	f	class:pvector	typeref:typename:T_ &
+operator []	src/pvector.h	/^  const T_& operator[](size_t n) const {$/;"	f	class:pvector	typeref:typename:const T_ &
+out_degree	src/graph.h	/^  int64_t out_degree(NodeID_ v) const {$/;"	f	class:CSRGraph	typeref:typename:int64_t
+out_el	src/command_line.h	/^  bool out_el() const { return out_el_; }$/;"	f	class:CLConvert	typeref:typename:bool
+out_el_	src/command_line.h	/^  bool out_el_ = false;$/;"	m	class:CLConvert	typeref:typename:bool
+out_filename	src/command_line.h	/^  std::string out_filename() const { return out_filename_; }$/;"	f	class:CLConvert	typeref:typename:std::string
+out_filename_	src/command_line.h	/^  std::string out_filename_ = "";$/;"	m	class:CLConvert	typeref:typename:std::string
+out_index_	src/graph.h	/^  DestID_** out_index_;$/;"	m	class:CSRGraph	typeref:typename:DestID_ **
+out_neigh	src/graph.h	/^  Neighborhood out_neigh(NodeID_ n, OffsetT start_offset = 0) const {$/;"	f	class:CSRGraph	typeref:typename:Neighborhood
+out_neighbors_	src/graph.h	/^  DestID_*  out_neighbors_;$/;"	m	class:CSRGraph	typeref:typename:DestID_ *
+out_sg	src/command_line.h	/^  bool out_sg() const { return out_sg_; }$/;"	f	class:CLConvert	typeref:typename:bool
+out_sg_	src/command_line.h	/^  bool out_sg_ = false;$/;"	m	class:CLConvert	typeref:typename:bool
+out_weighted	src/command_line.h	/^  bool out_weighted() const { return out_weighted_; }$/;"	f	class:CLConvert	typeref:typename:bool
+out_weighted_	src/command_line.h	/^  bool out_weighted_ = false;$/;"	m	class:CLConvert	typeref:typename:bool
+push_back	src/pvector.h	/^  void push_back(T_ val) {$/;"	f	class:pvector	typeref:typename:void
+push_back	src/sliding_queue.h	/^  void push_back(T to_add) {$/;"	f	class:QueueBuffer	typeref:typename:void
+push_back	src/sliding_queue.h	/^  void push_back(T to_add) {$/;"	f	class:SlidingQueue	typeref:typename:void
+pvector	src/pvector.h	/^  explicit pvector(size_t num_elements) {$/;"	f	class:pvector
+pvector	src/pvector.h	/^  pvector() : start_(nullptr), end_size_(nullptr), end_capacity_(nullptr) {}$/;"	f	class:pvector
+pvector	src/pvector.h	/^  pvector(iterator copy_begin, iterator copy_end)$/;"	f	class:pvector
+pvector	src/pvector.h	/^  pvector(pvector &&other)$/;"	f	class:pvector
+pvector	src/pvector.h	/^  pvector(size_t num_elements, T_ init_val) : pvector(num_elements) {$/;"	f	class:pvector
+pvector	src/pvector.h	/^class pvector {$/;"	c
+reserve	src/pvector.h	/^  void reserve(size_t num_elements) {$/;"	f	class:pvector	typeref:typename:void
+reset	src/bitmap.h	/^  void reset() {$/;"	f	class:Bitmap	typeref:typename:void
+reset	src/sliding_queue.h	/^  void reset() {$/;"	f	class:SlidingQueue	typeref:typename:void
+resize	src/pvector.h	/^  void resize(size_t num_elements) {$/;"	f	class:pvector	typeref:typename:void
+rng_	src/benchmark.h	/^  std::mt19937_64 rng_;$/;"	m	class:SourcePicker	typeref:typename:std::mt19937_64
+rng_	src/generator.h	/^  rng_t_ &rng_;$/;"	m	class:UniDist	typeref:typename:rng_t_ &
+scale	src/command_line.h	/^  int scale() const { return scale_; }$/;"	f	class:CLBase	typeref:typename:int
+scale_	src/command_line.h	/^  int scale_ = -1;$/;"	m	class:CLBase	typeref:typename:int
+scale_	src/generator.h	/^  int scale_;$/;"	m	class:Generator	typeref:typename:int
+set_bit	src/bitmap.h	/^  void set_bit(size_t pos) {$/;"	f	class:Bitmap	typeref:typename:void
+set_bit_atomic	src/bitmap.h	/^  void set_bit_atomic(size_t pos) {$/;"	f	class:Bitmap	typeref:typename:void
+shared	src/sliding_queue.h	/^  T *shared;$/;"	m	class:SlidingQueue	typeref:typename:T *
+shared_in	src/sliding_queue.h	/^  size_t shared_in;$/;"	m	class:SlidingQueue	typeref:typename:size_t
+shared_out_end	src/sliding_queue.h	/^  size_t shared_out_end;$/;"	m	class:SlidingQueue	typeref:typename:size_t
+shared_out_start	src/sliding_queue.h	/^  size_t shared_out_start;$/;"	m	class:SlidingQueue	typeref:typename:size_t
+size	src/pvector.h	/^  size_t size() const {$/;"	f	class:pvector	typeref:typename:size_t
+size	src/sliding_queue.h	/^  size_t size() const {$/;"	f	class:SlidingQueue	typeref:typename:size_t
+slide_window	src/sliding_queue.h	/^  void slide_window() {$/;"	f	class:SlidingQueue	typeref:typename:void
+sq	src/sliding_queue.h	/^  SlidingQueue<T> &sq;$/;"	m	class:QueueBuffer	typeref:typename:SlidingQueue<T> &
+start_	src/bitmap.h	/^  uint64_t *start_;$/;"	m	class:Bitmap	typeref:typename:uint64_t *
+start_	src/pvector.h	/^  T_* start_;$/;"	m	class:pvector	typeref:typename:T_ *
+start_offset_	src/graph.h	/^    OffsetT start_offset_;$/;"	m	class:CSRGraph::Neighborhood	typeref:typename:OffsetT
+start_time_	src/timer.h	/^  std::chrono::high_resolution_clock::time_point start_time_, elapsed_time_;$/;"	m	class:Timer	typeref:typename:std::chrono::high_resolution_clock::time_point
+start_vertex	src/command_line.h	/^  int64_t start_vertex() const { return start_vertex_; }$/;"	f	class:CLApp	typeref:typename:int64_t
+start_vertex_	src/command_line.h	/^  int64_t start_vertex_ = -1;$/;"	m	class:CLApp	typeref:typename:int64_t
+swap	src/bitmap.h	/^  void swap(Bitmap &other) {$/;"	f	class:Bitmap	typeref:typename:void
+swap	src/pvector.h	/^  void swap(pvector &other) {$/;"	f	class:pvector	typeref:typename:void
+symmetrize	src/command_line.h	/^  bool symmetrize() const { return symmetrize_; }$/;"	f	class:CLBase	typeref:typename:bool
+symmetrize_	src/builder.h	/^  bool symmetrize_;$/;"	m	class:BuilderBase	typeref:typename:bool
+symmetrize_	src/command_line.h	/^  bool symmetrize_ = false;$/;"	m	class:CLBase	typeref:typename:bool
+test	test/test.mk	/^test: test-score$/;"	t
+test-all	test/test.mk	/^test-all: test-build test-generate test-load test-verify$/;"	t
+test-build	test/test.mk	/^test-build: all$/;"	t
+test-generate	test/test.mk	/^test-generate: test-generate-g10 test-generate-u10$/;"	t
+test-generate-%	test/test.mk	/^test-generate-%: test\/out\/generate-%.out$/;"	t
+test-load	test/test.mk	/^test-load: test-load-4.gr test-load-4.el test-load-4.wel test-load-4.graph \\$/;"	t
+test-load-%	test/test.mk	/^test-load-%: test\/out\/load-%.out$/;"	t
+test-score	test/test.mk	/^test-score: test-all$/;"	t
+test-verify	test/test.mk	/^test-verify: $(addsuffix -$(TEST_GRAPH), $(addprefix test-verify-, $(KERNELS)))$/;"	t
+test-verify-%-$(TEST_GRAPH)	test/test.mk	/^test-verify-%-$(TEST_GRAPH): test\/out\/verify-%-$(TEST_GRAPH).out$/;"	t
+test/out	test/test.mk	/^test\/out:$/;"	t
+test/out/generate-%.out	test/test.mk	/^test\/out\/generate-%.out: test\/out $(GENERATE_KERNEL)$/;"	t
+test/out/load-%.out	test/test.mk	/^test\/out\/load-%.out: test\/out $(GENERATE_KERNEL)$/;"	t
+test/out/verify-%-$(TEST_GRAPH).out	test/test.mk	/^test\/out\/verify-%-$(TEST_GRAPH).out: test\/out %$/;"	t
+to_	src/util.h	/^  T_ to_;$/;"	m	class:Range	typeref:typename:T_
+tolerance	src/command_line.h	/^  double tolerance() const { return tolerance_; }$/;"	f	class:CLPageRank	typeref:typename:double
+tolerance_	src/command_line.h	/^  double tolerance_;$/;"	m	class:CLPageRank	typeref:typename:double
+u	src/graph.h	/^  SrcT u;$/;"	m	struct:EdgePair	typeref:typename:SrcT
+udist_	src/benchmark.h	/^  UniDist<NodeID, std::mt19937_64> udist_;$/;"	m	class:SourcePicker	typeref:typename:UniDist<NodeID,std::mt19937_64>
+uniform	src/command_line.h	/^  bool uniform() const { return uniform_; }$/;"	f	class:CLBase	typeref:typename:bool
+uniform_	src/command_line.h	/^  bool uniform_ = false;$/;"	m	class:CLBase	typeref:typename:bool
+v	src/graph.h	/^  DstT v;$/;"	m	struct:EdgePair	typeref:typename:DstT
+v	src/graph.h	/^  NodeID_ v;$/;"	m	struct:NodeWeight	typeref:typename:NodeID_
+vertices	src/graph.h	/^  Range<NodeID_> vertices() const {$/;"	f	class:CSRGraph	typeref:typename:Range<NodeID_>
+w	src/graph.h	/^  WeightT_ w;$/;"	m	struct:NodeWeight	typeref:typename:WeightT_
+word_offset	src/bitmap.h	/^  static uint64_t word_offset(size_t n) { return n \/ kBitsPerWord; }$/;"	f	class:Bitmap	typeref:typename:uint64_t
+x_	src/util.h	/^  T_ x_;$/;"	m	class:RangeIter	typeref:typename:T_
+~Bitmap	src/bitmap.h	/^  ~Bitmap() {$/;"	f	class:Bitmap
+~CSRGraph	src/graph.h	/^  ~CSRGraph() {$/;"	f	class:CSRGraph
+~MemoryCounter	src/util.h	/^      ~MemoryCounter() {$/;"	f	class:_flexograph_profile::MemoryCounter
+~QueueBuffer	src/sliding_queue.h	/^  ~QueueBuffer() {$/;"	f	class:QueueBuffer
+~SlidingQueue	src/sliding_queue.h	/^  ~SlidingQueue() {$/;"	f	class:SlidingQueue
+~pvector	src/pvector.h	/^  ~pvector() {$/;"	f	class:pvector
